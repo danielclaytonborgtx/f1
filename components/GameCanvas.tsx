@@ -13,6 +13,7 @@ interface Car {
   width: number
   height: number
   color: string
+  speed: number
 }
 
 interface Obstacle {
